@@ -1,5 +1,7 @@
 # Week 03 · ProbeFlow 작업 논문과 연구 스킬
 
+**2026-11-30 종료 기록** · [ProbeFlow 최종 작업 원고, 스킬 및 다른 프로젝트로의 전환 공지](closeout-20261130/README.md)
+
 - 작성자: 임경태 · @darkwingduck-code
 - 트랙: Auto-Paper · Week 03
 - 판본: 2026-11-02 a04 작업 원고. **최종 문서 검토 대기 초안**입니다.
