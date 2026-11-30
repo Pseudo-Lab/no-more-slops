@@ -16,4 +16,4 @@
 | [projects/oraeorae](projects/oraeorae/README.md) | @Woo-Yeol | [#10](https://github.com/Pseudo-Lab/no-more-slops/pull/10) |
 | [projects/fewshot](projects/fewshot/README.md) | @gogoymh | [#20](https://github.com/Pseudo-Lab/no-more-slops/pull/20) |
 | [projects/with-trainer](projects/with-trainer/README.md) | @Woo-Yeol | [#34](https://github.com/Pseudo-Lab/no-more-slops/pull/34) |
-| [projects/apartment-alert](projects/apartment-alert/README.md) | @Woo-Yeol | #PRNUM |
+| [projects/apartment-alert](projects/apartment-alert/README.md) | @Woo-Yeol | [#47](https://github.com/Pseudo-Lab/no-more-slops/pull/47) |
