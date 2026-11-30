@@ -18,7 +18,11 @@ if (!loc) {
   process.exit(1);
 }
 const u = new URL(loc);
-const ok = (cond, msg, fix) => console.log(`${cond ? "OK  " : "FAIL"} ${msg}${cond ? "" : `\n     → ${fix}`}`);
+// History: FAIL을 찍고도 0으로 끝나 CI·스크립트에서 실패를 못 잡았다(PR #39 리뷰). 하나라도 FAIL이면 1로 끝낸다.
+const ok = (cond, msg, fix) => {
+  if (!cond) process.exitCode = 1;
+  console.log(`${cond ? "OK  " : "FAIL"} ${msg}${cond ? "" : `\n     → ${fix}`}`);
+};
 ok(u.host === "kauth.kakao.com", `카카오 인증 서버로 보냄: ${u.host}`, "provider 설정 확인");
 const id = u.searchParams.get("client_id") ?? "";
 ok(id.length === 32, `client_id 길이 ${id.length}자 (REST API 키는 32자)`, "REST API 키를 넣었는지(JavaScript 키·네이티브 키 아님) 확인");
