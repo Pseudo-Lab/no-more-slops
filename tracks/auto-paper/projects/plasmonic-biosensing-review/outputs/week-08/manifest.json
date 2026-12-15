@@ -7,16 +7,17 @@
   ],
   "prepared_on": "2026-12-15",
   "status": "author_manuscript_for_peer_review",
-  "public_revision": "v12",
+  "public_revision": "v13",
   "author": "Gyeongtae Im",
   "title": "Surface Functionalization and Antifouling Engineering of Plasmonic Nanostructures for Optical Biosensing in Complex Biological Media",
-  "scientific_text_changes": false,
+  "scientific_text_changes": true,
+  "compared_with": "v12",
   "files": [
     {
       "path": "paper.pdf",
       "pages": 64,
-      "bytes": 1696126,
-      "sha256": "226d01a5d6933e0415c65844d57303d7a302f0a8011502c2f014ea0f18fa9a8d"
+      "bytes": 1695998,
+      "sha256": "fb3ced1f59e84985bf930c69669aa2e359df943d494447a2a8f232a3c797ff78"
     }
   ],
   "counts": {
