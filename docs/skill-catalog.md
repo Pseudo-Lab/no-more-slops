@@ -23,6 +23,9 @@
 | [paper-code-audit](../tracks/auto-paper/skills/paper-code-audit/SKILL.md) | 논문의 방법·설정·수치를 코드·데이터·실행 기록과 대조하고 다시 계산합니다. 결과로 원고를 고치는 `paper-results-reviser`와 달리 구현과의 불일치를 찾습니다. | [#21](https://github.com/Pseudo-Lab/no-more-slops/pull/21) |
 | [paper-readability-pass](../tracks/auto-paper/skills/paper-readability-pass/SKILL.md) | 빌드된 짧은 논문 PDF의 가독성을 회차마다 점검합니다. 채택 논문 구조 비교, 원고만 읽는 새 리뷰어, 글·캡션만 고치는 수정, 쪽 이미지 확인을 반복합니다. 숫자·결과 대조와 형식 검사는 하지 않습니다. | [#22](https://github.com/Pseudo-Lab/no-more-slops/pull/22) |
 | [paper-results-reviser](../tracks/auto-paper/skills/paper-results-reviser/SKILL.md) | 완료된 실험 결과와 원고의 주장·수치를 대조하고 수정합니다. | [#12](https://github.com/Pseudo-Lab/no-more-slops/pull/12) |
+| [paperbanana](../tracks/auto-paper/skills/paperbanana/SKILL.md) | 방법 설명과 캡션을 입력해 학술 개념도 후보를 생성하고 비평을 거쳐 다듬습니다. | [바이오센서 리뷰](../tracks/auto-paper/projects/plasmonic-biosensing-review/outputs/week-08/README.md) |
+| [imagegen](../tracks/auto-paper/skills/imagegen/SKILL.md) | 프롬프트와 참조 이미지를 바탕으로 비트맵 이미지를 만들거나 선택한 부분을 편집합니다. | [바이오센서 리뷰](../tracks/auto-paper/projects/plasmonic-biosensing-review/outputs/week-08/README.md) |
+| [ponytail](../tracks/auto-paper/skills/ponytail/SKILL.md) | 기존 구현을 먼저 확인하고 코드 수정 범위와 검증 항목을 정합니다. | [바이오센서 리뷰](../tracks/auto-paper/projects/plasmonic-biosensing-review/outputs/week-08/README.md) |
 | [human-judge-check](../tracks/auto-paper/skills/human-judge-check/SKILL.md) | LLM 판정 라벨 일부를 사람이 가린 화면에서 다시 판정하게 하고, 일치율과 κ를 라벨별·층별로 냅니다. | [#33](https://github.com/Pseudo-Lab/no-more-slops/pull/33) |
 | [mock-review-panel](../tracks/auto-paper/skills/mock-review-panel/SKILL.md) | 관점이 다른 새 리뷰어 3명에게 원고를 따로 심사받아 구체적 지적을 모읍니다. 점수로 채택을 예측하지 않고, 리뷰어 정확도를 채택·미채택 논문으로 보정하는 절차를 포함합니다. | [#33](https://github.com/Pseudo-Lab/no-more-slops/pull/33) |
 | [paper-review-local](../tracks/auto-paper/skills/paper-review-local/SKILL.md) | 로컬 원고·인용 키·그림·PDF 및 텍스트 중복을 검사합니다. | [#8](https://github.com/Pseudo-Lab/no-more-slops/pull/8) |

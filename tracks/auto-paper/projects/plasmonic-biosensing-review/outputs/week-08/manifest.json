@@ -1,0 +1,57 @@
+{
+  "schema": "weekly-paper-deliverables-v1",
+  "week": "08",
+  "activity_dates": [
+    "2026-12-07",
+    "2026-12-13"
+  ],
+  "prepared_on": "2026-12-15",
+  "status": "author_manuscript_for_peer_review",
+  "public_revision": "v12",
+  "author": "Gyeongtae Im",
+  "title": "Surface Functionalization and Antifouling Engineering of Plasmonic Nanostructures for Optical Biosensing in Complex Biological Media",
+  "scientific_text_changes": false,
+  "files": [
+    {
+      "path": "paper.pdf",
+      "pages": 64,
+      "bytes": 1696126,
+      "sha256": "226d01a5d6933e0415c65844d57303d7a302f0a8011502c2f014ea0f18fa9a8d"
+    }
+  ],
+  "counts": {
+    "figures": 7,
+    "tables": 7,
+    "references": 133,
+    "selected_applications": 21,
+    "main_text_equations": 168
+  },
+  "early_preprint": "https://doi.org/10.5281/zenodo.23071523",
+  "supplementary_files_included": false,
+  "skills": [
+    {
+      "name": "paperbanana",
+      "path": "tracks/auto-paper/skills/paperbanana/SKILL.md",
+      "source": "https://github.com/dwzhu-pku/PaperBanana/blob/836455537e863b5a2f40dace487a782c0bc5ef94/skill/SKILL.md",
+      "source_blob": "5eb8225a00fd59f14dc38c770df2dd63dfe48b9b",
+      "sha256_lf": "df09a057aaf91188d403fdaed0a867855e5e52ef124064f0fb1eb33e504ab92c",
+      "changes": "Removed one trailing blank line."
+    },
+    {
+      "name": "imagegen",
+      "path": "tracks/auto-paper/skills/imagegen/SKILL.md",
+      "source": "https://github.com/openai/codex/blob/8cabf5a6cf103cebe338d46346e43e3201e64f41/codex-rs/skills/src/assets/samples/imagegen/SKILL.md",
+      "source_blob": "c39b1f921ce679f08416ab16ceb01945835bb950",
+      "sha256_lf": "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba",
+      "changes": "None."
+    },
+    {
+      "name": "ponytail",
+      "path": "tracks/auto-paper/skills/ponytail/SKILL.md",
+      "source": "https://github.com/DietrichGebert/ponytail/blob/96608e078b2d5ea607c5c3b8b5a54d1c1fba6846/skills/ponytail/SKILL.md",
+      "source_blob": "d64edd32265ba21cbf5270158f04e97d96925f27",
+      "sha256_lf": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
+      "changes": "None."
+    }
+  ]
+}
