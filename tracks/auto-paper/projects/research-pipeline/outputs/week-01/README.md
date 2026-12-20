@@ -7,10 +7,11 @@
 
 ## 제출물
 
-#1의 원 기여는 재사용 연구 기획 스킬이며 별도 논문·발표자료가 첨부되지 않았습니다. 아래는 #12의 원 작성자가 제공한 외부 결과물 링크입니다. 해당 원본 파일은 저장소에 포함되어 있지 않습니다.
+#1의 원 기여는 재사용 연구 기획 스킬이며 별도 논문·발표자료가 첨부되지 않았습니다. 아래는 #12의 원 작성자가 제공한 외부 결과물 링크입니다. 논문 PDF 원본은 저장소에 포함되어 있지 않습니다.
 
 - [TestCase-Eval 논문 PDF](https://github.com/user-attachments/files/33341589/auto_paper_week1_Chewon_Cho.pdf)
 - [발표자료 PPTX](https://github.com/user-attachments/files/33341601/auto_paper_week1_Chewon_Cho.pptx)
+- [발표자료 PPTX (저장소 사본)](presentation.pptx): 위 링크와 같은 발표자료를 저장소에 추가했습니다. 2회차 세션 발표 ([영상 33:38부터](https://www.youtube.com/watch?v=vOntxtXhPeE&t=2018s)).
 
 ## 검증 범위
 
