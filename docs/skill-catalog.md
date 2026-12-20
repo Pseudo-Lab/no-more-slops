@@ -42,6 +42,11 @@
 | [sync-paper-results](../tracks/auto-paper/skills/sync-paper-results/SKILL.md) | 실행 기록에서 논문 표·그림 블록을 생성하고, 본문·README에 남은 옛 수치와 PDF 쪽수·참고문헌 시작 쪽을 검사합니다. | [#21](https://github.com/Pseudo-Lab/no-more-slops/pull/21) |
 | [translate-paper-to-english](../tracks/auto-paper/skills/translate-paper-to-english/SKILL.md) | 한국어 Word 논문을 구조를 보존한 영문 Word로 번역합니다. | [#4](https://github.com/Pseudo-Lab/no-more-slops/pull/4) |
 | [weekly-research-planner](../tracks/auto-paper/skills/weekly-research-planner/SKILL.md) | 연구 주제 MD를 일주일 실험과 4페이지 논문 작성으로 이어지는 일차별 실행 MD 7개로 변환합니다. 벤치마크 기반으로 연구 방향을 설계·선택하는 research-planner와 달리 세션별 순차 실행 파일을 만듭니다. | [#19](https://github.com/Pseudo-Lab/no-more-slops/pull/19) |
+| [research-review](../tracks/auto-paper/skills/research-review/SKILL.md) | 현재 폴더의 논문·슬라이드·대본·결과를 찾아 서로 독립된 리뷰어 6명과 과학적 점검 7가지로 발표 전 사전 심사를 하고, P0-P3 수정 순서와 예상 질문을 씁니다. 원고와 결과는 고치지 않습니다. `mock-review-panel`이 원고 하나를 리뷰어 3명에게 보이는 것과 달리 발표 자료와 실험 근거까지 함께 봅니다. | (이 PR) |
+| [research-revise](../tracks/auto-paper/skills/research-revise/SKILL.md) | `research-review` 보고서의 지적을 실제 원고·근거와 대조해 검증한 뒤 논문·슬라이드·대본을 함께 고칩니다. 결과를 새로 만들거나 실험을 돌리지 않습니다. | (이 PR) |
+| [paper-presentation](../tracks/auto-paper/skills/paper-presentation/SKILL.md) | 현재 저장소의 논문·검증된 결과로 편집 가능한 16:9 학술 발표 PPTX와 시간을 맞춘 슬라이드별 대본을 만듭니다. | (이 PR) |
+| [research-companion](../tracks/auto-paper/skills/research-companion/SKILL.md) | 연구 도중 질문·결정·결과·방향 변경을 `research_companion/` 기록과 살아 있는 발표 자료로 남기고, 원래 질문에서 벗어나는지 점검합니다. | (이 PR) |
+| [ml-research-integrity](../tracks/auto-paper/skills/ml-research-integrity/SKILL.md) | ML 연구의 설계·실행·평가·보고 전 과정에서 조용한 변경, 완료 위장, 누수, 선택적 보고, 근거 유실을 점검하는 짧은 규칙입니다. | (이 PR) |
 
 ## Auto-Application
 
